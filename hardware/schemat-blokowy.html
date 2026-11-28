@@ -1,0 +1,343 @@
+<title>PicoCarPod płytka nośna</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one wide schematic sheet on top, two reference columns (signals, open questions) below */
+:root {
+  --bg: #eef1f4;
+  --sheet: #fbfcfd;
+  --fg: #1c2530;
+  --muted: #5b6875;
+  --line: #c3ccd5;
+  --power: #c2410c;
+  --digital: #1d5fbf;
+  --analog: #12805c;
+  --rf: #7c3aed;
+  --block: #ffffff;
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12171d; --sheet: #182029; --fg: #e3e9ef; --muted: #9aa7b4; --line: #34414e;
+  --power: #fb8a4c; --digital: #6aa5ff; --analog: #4cc99a; --rf: #b294ff; --block: #1d2731; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12171d; --sheet: #182029; --fg: #e3e9ef; --muted: #9aa7b4; --line: #34414e;
+  --power: #fb8a4c; --digital: #6aa5ff; --analog: #4cc99a; --rf: #b294ff; --block: #1d2731; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); line-height: 1.5; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 24px; }
+h1 { font-size: 1.6rem; font-weight: 600; margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 4px 0 0; max-width: 70ch; }
+.sheet { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; overflow-x: auto; }
+svg { display: block; min-width: 900px; width: 100%; height: auto; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .85rem; color: var(--muted); padding: 0 4px; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 26px; height: 0; border-top: 3px solid; }
+.sw.dash { border-top-style: dashed; }
+.cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; }
+@media (max-width: 820px) { .cols { grid-template-columns: 1fr; } }
+.cols > section { min-width: 0; }
+h2 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+th, td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); }
+td.m { font-family: var(--mono); white-space: nowrap; font-variant-numeric: tabular-nums; }
+ol, ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: .92rem; }
+ol b, ul b { font-weight: 600; }
+.note { margin: 10px 0 0; font-size: .85rem; color: var(--muted); }
+
+/* SVG styling */
+.blk { fill: var(--block); stroke: var(--fg); stroke-width: 1.4; }
+.board { fill: none; stroke: var(--muted); stroke-width: 1.3; stroke-dasharray: 7 5; }
+.t { fill: var(--fg); font-family: var(--sans); font-size: 14px; font-weight: 600; }
+.s { fill: var(--muted); font-family: var(--sans); font-size: 11.5px; }
+.pin { fill: var(--fg); font-family: var(--mono); font-size: 11.5px; }
+.lbl { font-family: var(--mono); font-size: 11px; }
+.pw { stroke: var(--power); stroke-width: 2.4; fill: none; }
+.dg { stroke: var(--digital); stroke-width: 2; fill: none; }
+.an { stroke: var(--analog); stroke-width: 2.2; fill: none; }
+.gn { stroke: var(--muted); stroke-width: 1.6; fill: none; }
+.rf { stroke: var(--rf); stroke-width: 1.8; fill: none; stroke-dasharray: 6 5; }
+.cpw { fill: var(--power); } .cdg { fill: var(--digital); } .can { fill: var(--analog); } .crf { fill: var(--rf); } .cgn { fill: var(--muted); }
+.grp { fill: var(--muted); font-family: var(--sans); font-size: 10.5px; letter-spacing: .1em; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>PicoCarPod – płytka nośna, schemat blokowy</h1>
+    <p class="lede">Rewizja prototypowa: Pico W jako gotowy moduł (listwy albo lutowanie krawędziowe), wszystko inne na Twojej płytce. Zasilanie z kabla Volvo przez przetwornicę LMR54410F o stałej częstotliwości, dźwięk przez DAC PCM5101A z własnym LDO na wyjście liniowe złącza 30-pin, iAP1 po UART0. Stan ustaleń: 28.11.2026.</p>
+  </header>
+
+  <div class="sheet">
+  <svg viewBox="0 0 1120 750" role="img" aria-label="Schemat blokowy płytki PicoCarPod">
+    <defs>
+      <marker id="apw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="cpw"/></marker>
+      <marker id="adg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="cdg"/></marker>
+      <marker id="aan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="can"/></marker>
+      <marker id="arf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="crf"/></marker>
+    </defs>
+
+    <!-- Phone -->
+    <rect class="blk" x="880" y="14" width="200" height="52" rx="10"/>
+    <text class="t" x="980" y="37" text-anchor="middle">Telefon</text>
+    <text class="s" x="980" y="55" text-anchor="middle">Bluetooth A2DP + AVRCP</text>
+    <path class="rf" d="M915 66 L855 238" marker-start="url(#arf)" marker-end="url(#arf)"/>
+
+    <!-- Carrier board -->
+    <rect class="board" x="230" y="90" width="870" height="645" rx="8"/>
+    <text class="grp" x="246" y="112">TWOJA PŁYTKA NOŚNA</text>
+
+    <!-- 30-pin connector -->
+    <rect class="blk" x="20" y="110" width="180" height="610" rx="4"/>
+    <text class="t" x="35" y="136">Złącze 30-pin</text>
+    <text class="s" x="35" y="153">od kabla Volvo 31316394</text>
+    <text class="pin" x="35" y="164">19, 20 · +12 V</text>
+    <text class="pin" x="35" y="194">1,15,16,29,30,MP · GND</text>
+    <text class="pin" x="35" y="299">12 · TX iPod→auto</text>
+    <text class="pin" x="35" y="329">13 · RX auto→iPod</text>
+    <text class="pin" x="35" y="359">11 · GND serial</text>
+    <text class="pin" x="35" y="389">18 · 3,3 V / detekcja</text>
+    <text class="pin" x="35" y="614">4 · Line Out L</text>
+    <text class="pin" x="35" y="644">3 · Line Out R</text>
+    <text class="pin" x="35" y="674">2 · GND audio</text>
+
+    <!-- Power chain -->
+    <path class="pw" d="M200 160 H258" marker-end="url(#apw)"/>
+    <path class="gn" d="M200 190 H258"/>
+    <rect class="blk" x="260" y="130" width="160" height="76" rx="4"/>
+    <text class="t" x="340" y="158" text-anchor="middle">Ochrona wejścia</text>
+    <text class="s" x="340" y="177" text-anchor="middle">PTC 0,5 A · TVS SMF24A</text>
+    <text class="s" x="340" y="194" text-anchor="middle">wspólna masa zasilania</text>
+
+    <path class="pw" d="M420 168 H448" marker-end="url(#apw)"/>
+    <rect class="blk" x="450" y="130" width="150" height="76" rx="4"/>
+    <text class="t" x="525" y="158" text-anchor="middle">Przetwornica</text>
+    <text class="s" x="525" y="177" text-anchor="middle">LMR54410F · 12 → 5 V</text>
+    <text class="s" x="525" y="194" text-anchor="middle">36 V · stałe 1,1 MHz</text>
+
+    <path class="pw" d="M600 168 H628" marker-end="url(#apw)"/>
+    <text class="lbl cpw" x="614" y="160" text-anchor="middle">5V</text>
+    <rect class="blk" x="630" y="146" width="90" height="44" rx="4"/>
+    <text class="t" x="675" y="167" text-anchor="middle">Schottky</text>
+    <text class="s" x="675" y="182" text-anchor="middle">USB może zostać</text>
+
+    <path class="pw" d="M720 168 H1065 V568" marker-end="url(#apw)"/>
+    <circle cx="760" cy="168" r="3.5" class="cpw"/>
+    <path class="pw" d="M760 168 V238" marker-end="url(#apw)"/>
+    <text class="lbl cpw" x="768" y="215">VSYS</text>
+    <text class="lbl cpw" x="1058" y="300" text-anchor="end">+5 V</text>
+
+    <!-- Pico W -->
+    <rect class="blk" x="640" y="240" width="230" height="260" rx="6" style="stroke-width:2"/>
+    <text class="pin" x="760" y="258" text-anchor="middle">VSYS</text>
+    <text class="pin" x="650" y="299">GP0 UART0 TX</text>
+    <text class="pin" x="650" y="329">GP1 UART0 RX</text>
+    <text class="pin" x="650" y="389">3V3 OUT</text>
+    <text class="t" x="790" y="355" text-anchor="middle" style="font-size:15px">Raspberry Pi</text>
+    <text class="t" x="790" y="374" text-anchor="middle" style="font-size:15px">Pico W</text>
+    <text class="s" x="790" y="392" text-anchor="middle">RP2040 + CYW43439</text>
+    <text class="pin" x="862" y="424" text-anchor="end">USB</text>
+    <text class="pin" x="862" y="262" text-anchor="end">antena</text>
+    <text class="pin" x="670" y="490" text-anchor="middle">GP16</text>
+    <text class="pin" x="720" y="490" text-anchor="middle">GP17</text>
+    <text class="pin" x="770" y="490" text-anchor="middle">GP18</text>
+    <text class="pin" x="650" y="273">GP26 ADC0</text>
+
+    <!-- Input voltage sense -->
+    <circle cx="434" cy="168" r="3.5" class="cpw"/>
+    <path class="dg" d="M434 168 V226 H615 V269 H638" marker-end="url(#adg)"/>
+    <text class="lbl cdg" x="525" y="220" text-anchor="middle">pomiar 12 V · 100k/10k</text>
+    <text class="pin" x="830" y="490" text-anchor="middle">GP22</text>
+
+    <!-- USB to PC -->
+    <path class="dg" d="M872 420 H918" marker-start="url(#adg)" marker-end="url(#adg)"/>
+    <rect class="blk" x="920" y="395" width="120" height="50" rx="4"/>
+    <text class="t" x="980" y="416" text-anchor="middle">PC</text>
+    <text class="s" x="980" y="433" text-anchor="middle">UF2 · konsola</text>
+
+    <!-- LEDs and buttons -->
+    <text class="pin" x="862" y="474" text-anchor="end">GPIO</text>
+    <path class="dg" d="M872 470 H898" marker-start="url(#adg)" marker-end="url(#adg)"/>
+    <rect class="blk" x="900" y="456" width="150" height="60" rx="4"/>
+    <text class="t" x="975" y="477" text-anchor="middle">Diody i przyciski</text>
+    <text class="s" x="975" y="493" text-anchor="middle">LED: RUN · STATUS · ERROR</text>
+    <text class="s" x="975" y="508" text-anchor="middle">RESET · PAIR/USER</text>
+
+    <!-- Car-side line protection -->
+    <text class="grp" x="300" y="262">ESD · R SZEREGOWE · PULL-UP</text>
+    <rect class="blk" x="300" y="272" width="190" height="130" rx="4"/>
+    <text class="s" x="395" y="299" text-anchor="middle">ESD + 220 Ω</text>
+    <text class="s" x="395" y="329" text-anchor="middle">ESD + 220 Ω</text>
+    <text class="s" x="395" y="359" text-anchor="middle">do GND płytki</text>
+    <text class="s" x="395" y="389" text-anchor="middle">R ~1 kΩ do 3V3</text>
+
+    <path class="dg" d="M298 295 H202" marker-end="url(#adg)"/>
+    <path class="dg" d="M638 295 H492" marker-end="url(#adg)"/>
+    <text class="lbl cdg" x="565" y="288" text-anchor="middle">TX 3,3 V</text>
+    <path class="dg" d="M200 325 H298" marker-end="url(#adg)"/>
+    <path class="dg" d="M490 325 H638" marker-end="url(#adg)"/>
+    <text class="lbl cdg" x="565" y="318" text-anchor="middle">RX 3,3 V</text>
+    <path class="gn" d="M200 355 H300"/>
+    <path class="dg" d="M298 385 H202" marker-end="url(#adg)"/>
+    <path class="pw" d="M640 385 H492" marker-end="url(#apw)"/>
+    <text class="lbl cpw" x="565" y="378" text-anchor="middle">3V3</text>
+
+    <!-- I2S -->
+    <path class="dg" d="M670 500 V568" marker-end="url(#adg)"/>
+    <path class="dg" d="M720 500 V568" marker-end="url(#adg)"/>
+    <path class="dg" d="M770 500 V568" marker-end="url(#adg)"/>
+    <path class="dg" d="M830 500 V568" marker-end="url(#adg)"/>
+    <text class="lbl cdg" x="878" y="538">I2S + mute</text>
+
+    <!-- DAC -->
+    <rect class="blk" x="640" y="570" width="230" height="112" rx="4"/>
+    <text class="pin" x="670" y="588" text-anchor="middle">DIN</text>
+    <text class="pin" x="720" y="588" text-anchor="middle">BCK</text>
+    <text class="pin" x="770" y="588" text-anchor="middle">LRCK</text>
+    <text class="pin" x="830" y="588" text-anchor="middle">XSMT</text>
+    <text class="t" x="755" y="622" text-anchor="middle">DAC PCM5101A</text>
+    <text class="s" x="755" y="641" text-anchor="middle">2,1 Vrms, wyjście wokół masy</text>
+    <text class="s" x="755" y="658" text-anchor="middle">SCK do GND (wewnętrzna PLL)</text>
+
+    <!-- LDO -->
+    <rect class="blk" x="930" y="570" width="150" height="112" rx="4"/>
+    <text class="t" x="1005" y="608" text-anchor="middle">LDO TPS7A2033</text>
+    <text class="s" x="1005" y="627" text-anchor="middle">3,3 V · szum 7 µV</text>
+    <text class="s" x="1005" y="644" text-anchor="middle">filtr RC na wejściu</text>
+    <path class="pw" d="M930 626 H872" marker-end="url(#apw)"/>
+    <text class="lbl cpw" x="901" y="618" text-anchor="middle">3V3A</text>
+
+    <!-- Attenuator -->
+    <path class="an" d="M640 610 H602" marker-end="url(#aan)"/>
+    <path class="an" d="M640 640 H602" marker-end="url(#aan)"/>
+    <text class="lbl can" x="621" y="604" text-anchor="middle">L</text>
+    <text class="lbl can" x="621" y="634" text-anchor="middle">R</text>
+    <rect class="blk" x="450" y="580" width="150" height="90" rx="4"/>
+    <text class="t" x="525" y="606" text-anchor="middle">Tłumik + filtr</text>
+    <text class="s" x="525" y="625" text-anchor="middle">2,1 → ~1 Vrms</text>
+    <text class="s" x="525" y="642" text-anchor="middle">RC przeciw EMI</text>
+
+    <!-- Ground isolation -->
+    <path class="an" d="M450 610 H422" marker-end="url(#aan)"/>
+    <path class="an" d="M450 640 H422" marker-end="url(#aan)"/>
+    <rect class="blk" x="260" y="580" width="160" height="110" rx="4"/>
+    <text class="t" x="340" y="606" text-anchor="middle">Separacja masy</text>
+    <text class="s" x="340" y="625" text-anchor="middle">R1 47 Ω (0603)</text>
+    <text class="s" x="340" y="642" text-anchor="middle">zworka JP1 obok: 0 Ω</text>
+    <text class="s" x="340" y="676" text-anchor="middle">GND audio osobno</text>
+    <path class="an" d="M258 610 H202" marker-end="url(#aan)"/>
+    <path class="an" d="M258 640 H202" marker-end="url(#aan)"/>
+    <path class="an" d="M200 670 H260" style="stroke-dasharray:2 3"/>
+  </svg>
+  </div>
+
+  <div class="legend">
+    <span><i class="sw" style="border-color:var(--power)"></i>zasilanie</span>
+    <span><i class="sw" style="border-color:var(--digital)"></i>sygnały cyfrowe</span>
+    <span><i class="sw" style="border-color:var(--analog)"></i>audio analogowe</span>
+    <span><i class="sw" style="border-color:var(--muted)"></i>masa</span>
+    <span><i class="sw dash" style="border-color:var(--rf)"></i>radio Bluetooth</span>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>Przypisanie sygnałów</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>Pico W</th><th>Do</th><th>Uwagi</th></tr></thead>
+        <tbody>
+          <tr><td class="m">GP0 (UART0 TX)</td><td class="m">dock 12</td><td>iAP1, 19200 8N1 na start, możliwe 57600</td></tr>
+          <tr><td class="m">GP1 (UART0 RX)</td><td class="m">dock 13</td><td>3,3 V TTL</td></tr>
+          <tr><td class="m">GP4 (UART1 TX)</td><td class="m">złącze UART</td><td>logi bez USB</td></tr>
+          <tr><td class="m">GP5 (UART1 RX)</td><td class="m">złącze UART</td><td>także podsłuch prawdziwego iPoda</td></tr>
+          <tr><td class="m">GP16</td><td class="m">DAC DIN</td><td>przeniesione z GP26–28, żeby zwolnić ADC; w firmware opcje budowania PICOCARPOD_I2S_*</td></tr>
+          <tr><td class="m">GP17</td><td class="m">DAC BCK</td><td>LRCK musi być BCK+1</td></tr>
+          <tr><td class="m">GP18</td><td class="m">DAC LRCK</td><td></td></tr>
+          <tr><td class="m">GP20 (I2C0 SDA)</td><td class="m">złącze I2C</td><td>pull-upy 4,7 kΩ do 3V3</td></tr>
+          <tr><td class="m">GP21 (I2C0 SCL)</td><td class="m">złącze I2C</td><td>mały OLED albo przyszłe pomysły</td></tr>
+          <tr><td class="m">GP26 (ADC0)</td><td class="m">pomiar 12 V</td><td>dzielnik 100 kΩ / 10 kΩ + 100 nF, za ochroną wejścia; 14,4 V daje 1,31 V, zakres do 36 V</td></tr>
+          <tr><td class="m">GP22</td><td class="m">DAC XSMT</td><td>nowy pin: wyciszenie przy starcie i rozłączeniu</td></tr>
+          <tr><td class="m">VSYS (39)</td><td class="m">5 V przez Schottky</td><td>USB i auto mogą być podłączone naraz</td></tr>
+          <tr><td class="m">3V3 OUT (36)</td><td class="m">pull-up dock 18</td><td>logika; DAC ma własny LDO</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>Do sprawdzenia w aucie, zanim zamówisz płytkę</h2>
+      <ol>
+        <li><b>Czy na pinach 19/20 naprawdę jest 12 V</b> (przy pracującym silniku ok. 14 V) i czy na pinie 23 jest 5 V. Jeśli jest 5 V, przetwornica odpada: zostaw zworkę 0 Ω z pinu 23 na szynę 5 V.</li>
+        <li><b>Gniazdo 30-pin:</b> kabel ma wtyk, więc potrzebujesz gniazda „od strony iPoda”. Te części są tylko z AliExpress albo z demontażu. Alternatywa: przeciąć kabel i dać złącze JST.</li>
+        <li><b>Poziom audio:</b> jak głośno gra radio z 1 Vrms. Tłumik zrób na rezystorach z footprintami, żeby dobrać wartości.</li>
+        <li><b>Pętla masy:</b> jedna płaszczyzna masy, pin 2 (GNDA) połączony z nią przez R1 = 47 Ω przy wyjściu DAC-a; tłumik, filtry i tuleja jacka wracają do GNDA. Równolegle do R1 jest rozwarta zworka lutownicza JP1: zalanie jej daje 0 Ω. W aucie porównaj szum z JP1 rozwartą i zalaną, R1 można też wymienić na 10 Ω albo ferryt; w ostateczności zewnętrzny separator z transformatorami.</li>
+        <li><b>Pin 18:</b> czy radio wykrywa „iPoda” po samym podciągnięciu do 3,3 V.</li>
+        <li><b>Szczytowy pobór prądu:</b> zmierz obecny zestaw Pico W z Pico-Audio na 5 V. Przetwornica daje 1 A, szacunek to 0,2–0,4 A.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Założenia: diody i przyciski</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>Element</th><th>Pin</th><th>Część (0805)</th><th>Zadanie</th></tr></thead>
+        <tbody>
+          <tr><td class="m">LED RUN (D4)</td><td class="m">GP10</td><td class="m">zielona KT-0805G<br>C2297</td><td>miga, gdy kręci się główna pętla; przełączana z pętli, nie z timera, razem z watchdogiem RP2040</td></tr>
+          <tr><td class="m">LED STATUS (D5)</td><td class="m">GP9</td><td class="m">biała KT-0805W<br>C34499</td><td>stan połączenia Bluetooth, rytm w tabeli obok</td></tr>
+          <tr><td class="m">LED ERROR (D7)</td><td class="m">GP8</td><td class="m">czerwona NCD0805R1<br>C84256</td><td>kod błędu liczbą błysków (1 = radio CYW43, 2 = DAC/I2S, 3 = brak odpowiedzi auta po iAP1); świeci ciągle po restarcie z watchdoga i po panic; zatrzaśnięta do resetu albo naciśnięcia przycisku</td></tr>
+          <tr><td class="m">LED 5 V (D6)</td><td class="m">szyna +5 V</td><td class="m">czerwona NCD0805R1<br>C84256</td><td>świeci, gdy jest zasilanie 5 V</td></tr>
+          <tr><td class="m">Przycisk RESET (SW3)</td><td class="m">RUN (30)</td><td></td><td>zwiera RUN do GND; BOOTSEL zostaje na module, obudowa musi dawać do niego dostęp</td></tr>
+          <tr><td class="m">Przycisk PAIR/USER (SW1)</td><td class="m">GP15</td><td></td><td>krótko = tryb parowania, 5 s = wyczyść sparowane urządzenia; kasuje też zatrzaśnięty błąd</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Wszystkie diody to części basic JLCPCB (stan bazy z 27.11.2026). Diody na GPIO świecą przy stanie niskim: anoda przez rezystor do 3V3, katoda do pinu. Diody DEBUG na razie nie ma. Opisy na warstwie opisowej płytki.</p>
+    </section>
+    <section>
+      <h2>Dioda STATUS: rytm</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>Stan Bluetooth</th><th>Dioda</th></tr></thead>
+        <tbody>
+          <tr><td>szuka znanego telefonu</td><td>wolne miganie, ok. 1 Hz</td></tr>
+          <tr><td>tryb parowania</td><td>szybkie miganie, ok. 4 Hz</td></tr>
+          <tr><td>połączony, cisza</td><td>świeci ciągle</td></tr>
+          <tr><td>połączony, gra muzyka</td><td>świeci, krótko gaśnie co 2 s</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section style="grid-column:1/-1">
+      <h2>Założenia: diagnostyka i złącza</h2>
+      <ul>
+        <li><b>Pomiar napięcia wejściowego:</b> I2S przeniesione na GP16–18, GP26 (ADC0) mierzy 12 V przez dzielnik. Firmware wie, czy jest w aucie, i zdąży wyciszyć DAC przed zanikiem zasilania.</li>
+        <li><b>Gniazdo jack 3,5 mm</b> równolegle do wyjścia liniowego: test dźwięku na biurku i zapas przez AUX. Już na schemacie.</li>
+        <li><b>Zworka między przetwornicą a VSYS:</b> pomiar 5 V przed podłączeniem Pico. Już na schemacie.</li>
+        <li><b>Punkty pomiarowe:</b> 12 V, 5 V, 3V3, 3V3A, iAP TX/RX, I2S i 2–3 pady GND na sondę.</li>
+        <li><b>Dioda zasilania na 5 V.</b> Już na schemacie. Diody na 3V3 nie będzie.</li>
+        <li><b>Złącze UART1</b> (GP4/GP5): logi bez USB, RX do podsłuchu prawdziwego iPoda.</li>
+        <li><b>Złącze I2C</b> (GP20/GP21) na mały OLED albo przyszłe pomysły.</li>
+      </ul>
+    </section>
+    <section style="grid-column:1/-1">
+      <h2>Do decyzji</h2>
+      <ul>
+        <li><b>Złącze SWD</b> (SWCLK, SWDIO, GND) na debugger, gdy firmware się zawiesi.</li>
+      </ul>
+    </section>
+    <section style="grid-column:1/-1">
+      <h2>Wybrane części zasilania (JLCPCB, stan bazy z 27.11.2026)</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>Funkcja</th><th>Część</th><th>LCSC</th><th>Status</th><th>Uwagi</th></tr></thead>
+        <tbody>
+          <tr><td>Przetwornica 12 → 5 V</td><td class="m">LMR54410FDBVR</td><td class="m">C3193115</td><td>extended</td><td>4–36 V (maks. 45 V), 1 A, stałe 1,1 MHz bez pomijania impulsów, EN do VIN</td></tr>
+          <tr><td>Cewka</td><td class="m">FNR6045S150MT</td><td class="m">C168078</td><td>extended</td><td>15 µH, nasycenie 2,7 A, 6×6 mm</td></tr>
+          <tr><td>Kondensator wejściowy</td><td class="m">10 µF / 50 V + 100 nF / 50 V</td><td class="m">C13585, C14663</td><td>basic</td><td>tuż przy pinach VIN i GND</td></tr>
+          <tr><td>Kondensatory wyjściowe</td><td class="m">2× 22 µF / 25 V</td><td class="m">C12891</td><td>basic</td><td>ceramiczne, 1206</td></tr>
+          <tr><td>Bootstrap</td><td class="m">100 nF / 50 V</td><td class="m">C14663</td><td>basic</td><td>między CB i SW</td></tr>
+          <tr><td>Dzielnik napięcia</td><td class="m">68 kΩ / 13 kΩ, 1%</td><td class="m">C23231, C22797</td><td>basic</td><td>daje 4,98 V</td></tr>
+          <tr><td>TVS na wejściu</td><td class="m">SMF24A</td><td class="m">C19077514</td><td>preferred</td><td>ogranicza do ok. 39 V</td></tr>
+          <tr><td>Bezpiecznik polimerowy</td><td class="m">JK-nSMD050-30</td><td class="m">C720075</td><td>extended</td><td>0,5 A / 30 V, 1206</td></tr>
+          <tr><td>Dioda do VSYS</td><td class="m">SS14</td><td class="m">C2480</td><td>basic</td><td>USB i auto mogą być podłączone naraz</td></tr>
+          <tr><td>LDO dla DAC-a</td><td class="m">TPS7A2033PDBVR</td><td class="m">C2862740</td><td>extended</td><td>3,3 V, szum 7 µV; na wejściu rezystor 2,2–4,7 Ω i 10 µF</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </div>
+</div>
