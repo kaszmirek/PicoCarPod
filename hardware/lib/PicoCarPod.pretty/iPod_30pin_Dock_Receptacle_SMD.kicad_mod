@@ -27,7 +27,7 @@
 			)
 		)
 	)
-	(property "Datasheet" "https://www.sparkfun.com/products/8035"
+	(property "Datasheet" "https://web.archive.org/web/20130131020646/http://www.sparkfun.com/datasheets/DevTools/iPod/iPod-SMD.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -216,13 +216,6 @@
 		)
 	)
 	(pad "" np_thru_hole circle
-		(at -10.825 -5.025)
-		(size 1.3 1.3)
-		(drill 1.3)
-		(layers "*.Cu" "*.Mask")
-		(uuid "6419464a-60ed-41dd-855e-6fecb0ab0a55")
-	)
-	(pad "" np_thru_hole circle
 		(at -6.25 -2.125)
 		(size 1.1 1.1)
 		(drill 1.1)
@@ -235,13 +228,6 @@
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(uuid "d762b6c0-55ac-40d6-b3a6-f0cbab97a8ed")
-	)
-	(pad "" np_thru_hole circle
-		(at 10.825 -5.025)
-		(size 1.3 1.3)
-		(drill 1.3)
-		(layers "*.Cu" "*.Mask")
-		(uuid "93b09acf-5e79-4121-978c-31a1459b4fb4")
 	)
 	(pad "1" smd rect
 		(at -7.25 0)
@@ -429,6 +415,22 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e193aeb1-8d71-4824-8939-b4d66fb16b53")
 	)
+	(pad "MP" thru_hole oval
+		(at -10.825 -5.025)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6419464a-60ed-41dd-855e-6fecb0ab0a55")
+	)
+	(pad "MP" thru_hole oval
+		(at 10.825 -5.025)
+		(size 1.1 1.9)
+		(drill oval 0.6 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "93b09acf-5e79-4121-978c-31a1459b4fb4")
+	)
 	(pad "MP" smd rect
 		(at 11.65 -2.475)
 		(size 1.4 2.05)
@@ -436,4 +438,15 @@
 		(uuid "6bcd9600-99d1-44f2-8f6e-ed67cede982d")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../lib/PicoCarPod.3dshapes/iPod_30pin_Dock_Receptacle_SMD.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
