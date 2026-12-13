@@ -5,129 +5,6 @@
 	(uuid "667382fa-4c43-4255-b33a-53ab34579fd1")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -2601,6 +2478,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 80.01) (xy 219.71 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1972a410-77b3-4b31-8583-b01ed702fa3b")
+	)
+	(wire
+		(pts
 			(xy 86.36 97.79) (xy 121.92 97.79)
 		)
 		(stroke
@@ -2618,16 +2505,6 @@
 			(type default)
 		)
 		(uuid "277fe6ad-3617-400d-b7e8-cfff7569ae79")
-	)
-	(wire
-		(pts
-			(xy 201.93 76.2) (xy 201.93 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "296cd359-f75d-4a41-9279-b5702324a1fe")
 	)
 	(wire
 		(pts
@@ -2668,16 +2545,6 @@
 			(type default)
 		)
 		(uuid "38adc19c-60d7-4e91-b4c1-7382dbef12af")
-	)
-	(wire
-		(pts
-			(xy 201.93 102.87) (xy 219.71 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cf8cb77-abf0-4d7b-8147-d6113e312b29")
 	)
 	(wire
 		(pts
@@ -2741,16 +2608,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 101.6) (xy 193.04 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f3ac4ed-4524-43e6-a5d4-2de91b936d82")
-	)
-	(wire
-		(pts
 			(xy 110.49 87.63) (xy 121.92 87.63)
 		)
 		(stroke
@@ -2781,16 +2638,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 76.2) (xy 193.04 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b6a71db-32a3-40d6-8df4-f59ab46ad3fe")
-	)
-	(wire
-		(pts
 			(xy 96.52 91.44) (xy 96.52 95.25)
 		)
 		(stroke
@@ -2798,6 +2645,16 @@
 			(type default)
 		)
 		(uuid "6bdb8005-e850-47a5-a9ba-31d50e218fa2")
+	)
+	(wire
+		(pts
+			(xy 208.28 77.47) (xy 219.71 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d313743-895c-43b6-bacb-0e595e340a0f")
 	)
 	(wire
 		(pts
@@ -2841,13 +2698,13 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 101.6) (xy 201.93 102.87)
+			(xy 208.28 102.87) (xy 219.71 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7d7ee58d-7c8a-4e77-a8ff-86ffe26fa647")
+		(uuid "838b92be-adde-4ec9-a96a-8d035c56d3d2")
 	)
 	(wire
 		(pts
@@ -2868,16 +2725,6 @@
 			(type default)
 		)
 		(uuid "869e17fa-65ba-4c52-a307-f5bf43488251")
-	)
-	(wire
-		(pts
-			(xy 201.93 77.47) (xy 219.71 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e108208-7741-4da0-a59f-aa1f5db0e5f2")
 	)
 	(wire
 		(pts
@@ -2951,16 +2798,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 105.41) (xy 219.71 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a725b7c6-9bac-410f-b17c-392927b30e39")
-	)
-	(wire
-		(pts
 			(xy 74.93 91.44) (xy 74.93 100.33)
 		)
 		(stroke
@@ -2968,6 +2805,16 @@
 			(type default)
 		)
 		(uuid "ac5319d8-e4f2-4c62-9817-6295f6d3aa8b")
+	)
+	(wire
+		(pts
+			(xy 208.28 105.41) (xy 219.71 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b188c5ac-68da-4592-9bb3-aca1972cb104")
 	)
 	(wire
 		(pts
@@ -3028,16 +2875,6 @@
 			(type default)
 		)
 		(uuid "e087cc35-1dcf-4aa4-bcd1-f99dfe94db11")
-	)
-	(wire
-		(pts
-			(xy 193.04 80.01) (xy 219.71 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e75f4eb0-0e06-4e85-b1c5-4a3db08231d0")
 	)
 	(wire
 		(pts
@@ -3238,7 +3075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "008a4279-9dce-4f96-aa9a-8b592301bfae")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 227.33 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3260,7 +3097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 224.79 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3308,7 +3145,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -3326,7 +3163,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0333ab9e-f2bb-4fac-ac3a-abc3ed58343f")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR024"
 			(at 241.3 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3386,7 +3223,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR063")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -3404,7 +3241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "141ca7ee-c61e-4f77-b38c-cfc91079f410")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR022"
 			(at 218.44 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3464,7 +3301,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR062")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -3482,7 +3319,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1cd7db20-0d1c-4c44-b30f-dd64af280f85")
-		(property "Reference" "D4"
+		(property "Reference" "D1"
 			(at 77.47 87.5664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3537,6 +3374,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2297"
+			(at 74.93 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 74.93 88.9 0)
 			(hide yes)
@@ -3557,7 +3405,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "D4")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -3575,7 +3423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2463304b-8d5c-442f-8620-dfa468b6bb3d")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR019"
 			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3635,7 +3483,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR060")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -3653,7 +3501,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fd92556-9b29-48f9-936a-62b0139807e6")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR011"
 			(at 74.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3713,7 +3561,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR04")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -3731,7 +3579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cb4738f-8254-4fb9-bf6a-27c07e13cc37")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR021"
 			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3791,7 +3639,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR061")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -3809,7 +3657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40c9bbe2-070d-464c-a574-a44f0be051e6")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR018"
 			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3869,7 +3717,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR06")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -3887,7 +3735,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42e9ff2d-fa2d-4b04-9868-d14ca33d9b07")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR016"
 			(at 110.49 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3947,7 +3795,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR058")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -3965,7 +3813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45ee07ae-39df-4ba1-aeeb-b70c4009e6ca")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 227.33 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3987,7 +3835,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 224.79 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4032,7 +3880,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -4050,7 +3898,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4653585d-2caf-4e85-8d81-32a1f565f637")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR014"
 			(at 109.22 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4110,86 +3958,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 193.04 101.6 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "49f7c665-d3d2-46a1-8209-e2a049f5bd54")
-		(property "Reference" "TP1"
-			(at 195.58 99.5681 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SCL"
-			(at 195.58 97.0281 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "839020ea-1719-4c7b-ac52-1088e165164a")
-		)
-		(instances
-			(project "PicoCarPod_hardware"
-				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "TP1")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -4207,7 +3976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "515e4306-8496-42f1-85d2-31071e9f1d6d")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR025"
 			(at 250.19 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4267,7 +4036,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR064")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -4285,7 +4054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53adc204-fa1a-43f0-a19b-406ed4d77385")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR020"
 			(at 168.91 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4345,7 +4114,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR052")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -4363,7 +4132,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f5a73ba-1a7a-4d13-aedf-64417f76884b")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR012"
 			(at 86.36 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4423,7 +4192,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR05")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -4441,7 +4210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "638ef4e4-a7cb-4d00-b74f-8b494f3aa794")
-		(property "Reference" "D5"
+		(property "Reference" "D2"
 			(at 88.9 87.5664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4496,6 +4265,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C34499"
+			(at 86.36 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 86.36 88.9 0)
 			(hide yes)
@@ -4516,7 +4296,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "D5")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -4534,7 +4314,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69134b71-5fe7-41b6-8ce0-5c32213e34f8")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR013"
 			(at 96.52 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4594,7 +4374,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR055")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -4612,7 +4392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84e137b2-2fa6-4e60-a69c-9a6efc997249")
-		(property "Reference" "D7"
+		(property "Reference" "D3"
 			(at 99.06 87.5664 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,6 +4447,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+			(at 96.52 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 96.52 88.9 0)
 			(hide yes)
@@ -4687,7 +4478,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "D7")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -4705,7 +4496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c9f1f95-c5de-4c74-93f5-a334ae3dcd6c")
-		(property "Reference" "R21"
+		(property "Reference" "R9"
 			(at 238.76 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4727,7 +4518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 241.3 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4760,6 +4551,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 241.3 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cb20fca6-7133-432c-ada5-959a3440f436")
 		)
@@ -4769,7 +4571,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "R21")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -4809,7 +4611,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
 			(at 105.41 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4833,6 +4635,17 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 110.49 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C720477"
+			(at 105.41 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4869,7 +4682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a52bf456-b6fc-4f10-83fe-23e4a169ecb8")
-		(property "Reference" "R13"
+		(property "Reference" "R5"
 			(at 77.47 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,7 +4704,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 74.93 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -4924,6 +4737,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 74.93 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "13629dee-d93b-4cc0-b243-bc844369fe77")
 		)
@@ -4933,7 +4757,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "R13")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -4951,7 +4775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a790d9b0-c856-4da5-85e8-e832fb0e012e")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR017"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5011,7 +4835,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR033")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -5029,7 +4853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9ea1ec0-fe12-4f11-b1c8-98cc7eb93df1")
-		(property "Reference" "SW3"
+		(property "Reference" "SW2"
 			(at 115.57 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5049,7 +4873,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
 			(at 115.57 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5082,6 +4906,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C720477"
+			(at 115.57 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0039ba81-daf5-4aba-9fe7-bd271f4d31bb")
 		)
@@ -5091,7 +4926,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "SW3")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -5109,7 +4944,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b884b2d6-bbab-4e92-a6a6-0a7430c2d7f3")
-		(property "Reference" "R19"
+		(property "Reference" "R8"
 			(at 113.03 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5131,7 +4966,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5164,6 +4999,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 110.49 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b646fad8-964e-4210-ad2c-62be85ce866f")
 		)
@@ -5173,7 +5019,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "R19")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -5191,7 +5037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbfec396-8fed-4402-8db2-b33b2c2e997e")
-		(property "Reference" "R20"
+		(property "Reference" "R10"
 			(at 247.65 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5213,7 +5059,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 250.19 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5246,6 +5092,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 250.19 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2423a765-3d94-489d-ae3d-d343132d86c7")
 		)
@@ -5255,7 +5112,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "R20")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -5273,7 +5130,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9585973-d282-4702-bcb9-e03be47fd7f5")
-		(property "Reference" "R14"
+		(property "Reference" "R6"
 			(at 88.9 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5295,7 +5152,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 86.36 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5328,6 +5185,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22843"
+			(at 86.36 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c13e4ffe-22b4-49dc-8e81-e866dbb5acf2")
 		)
@@ -5337,7 +5205,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "R14")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5355,7 +5223,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce7769a6-d9d2-4dc8-9d35-53f76981a474")
-		(property "Reference" "R18"
+		(property "Reference" "R7"
 			(at 99.06 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5245,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5410,6 +5278,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C4190"
+			(at 96.52 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "378245c6-4da1-4b28-8d50-23eee590c1ea")
 		)
@@ -5419,7 +5298,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "R18")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -5437,7 +5316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d151392c-32f7-4718-8b7b-28bb25b4984c")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR023"
 			(at 218.44 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5497,165 +5376,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR054")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 201.93 101.6 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d3313ec4-b705-40a3-8df9-477beb0b1f6d")
-		(property "Reference" "TP2"
-			(at 204.47 99.5681 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SDA"
-			(at 204.47 97.0281 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 201.93 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6faf742-fd35-4f11-9df7-22204206ff2a")
-		)
-		(instances
-			(project "PicoCarPod_hardware"
-				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 193.04 76.2 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "df181c4c-809e-49e8-921c-49ad76ebd364")
-		(property "Reference" "TP3"
-			(at 195.58 74.1681 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "RX"
-			(at 195.58 71.6281 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 193.04 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a144f723-cd64-4dbe-b5ac-0393f8c973e1")
-		)
-		(instances
-			(project "PicoCarPod_hardware"
-				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "TP3")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -5858,85 +5579,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 201.93 76.2 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f5c8503b-4db6-40be-a47d-aeae651a9b46")
-		(property "Reference" "TP4"
-			(at 204.47 74.1681 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TX"
-			(at 204.47 71.6281 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 201.93 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ff3b4ab-1e5b-4676-a873-8c2defb6295e")
-		)
-		(instances
-			(project "PicoCarPod_hardware"
-				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 110.49 110.49 0)
 		(unit 1)
@@ -5948,7 +5590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f66c1598-6551-4beb-9caf-79ae3b0ba8f8")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR015"
 			(at 110.49 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6008,7 +5650,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716/02e01d62-c7bd-41d8-96e0-b592e21b1b4d"
-					(reference "#PWR059")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)

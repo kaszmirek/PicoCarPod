@@ -5,6 +5,129 @@
 	(uuid "6ddcfbb3-7d6c-422a-90fb-94d6da85b716")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -2133,6 +2256,12 @@
 		(uuid "b252c398-e2cc-48e9-883f-ed855bc560dc")
 	)
 	(junction
+		(at 119.38 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d57782aa-ea18-466c-950f-426bd9c40703")
+	)
+	(junction
 		(at 115.57 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2234,7 +2363,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 85.09) (xy 133.35 87.63)
+			(xy 138.43 85.09) (xy 138.43 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2344,7 +2473,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 87.63) (xy 130.81 87.63)
+			(xy 138.43 87.63) (xy 135.89 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2381,6 +2510,16 @@
 			(type default)
 		)
 		(uuid "57613327-6fc0-45a0-8c09-c65663093e26")
+	)
+	(wire
+		(pts
+			(xy 123.19 83.82) (xy 123.19 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "596fb275-6ac2-46d7-bca1-1be16bdb239c")
 	)
 	(wire
 		(pts
@@ -2421,6 +2560,16 @@
 			(type default)
 		)
 		(uuid "6c7b7def-8cd4-479b-abfe-4890db1dd3eb")
+	)
+	(wire
+		(pts
+			(xy 123.19 85.09) (xy 119.38 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6db8eb69-b533-441b-8ff8-597e13a6b0ac")
 	)
 	(wire
 		(pts
@@ -2584,7 +2733,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 87.63) (xy 125.73 87.63)
+			(xy 114.3 87.63) (xy 130.81 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2784,7 +2933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "003bb274-178e-4bbc-81bf-fb0844610d78")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR02"
 			(at 115.57 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -2844,7 +2993,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR024")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2862,7 +3011,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2481fcd1-5382-4409-b735-f47d03828a17")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09"
 			(at 130.81 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -2922,7 +3071,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR07")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -2940,7 +3089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39da258d-7c59-4bb9-84ee-69a7a82a11d5")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR07"
 			(at 125.73 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3000,7 +3149,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR01")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3018,7 +3167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40d24538-f589-48c3-ab9c-8102e9b087fb")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR06"
 			(at 119.38 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3078,7 +3227,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR041")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -3116,7 +3265,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 120.65 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3176,7 +3325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4eb0fe93-1a94-480b-8e46-74c250e13c45")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 149.86 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3196,7 +3345,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.86 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3219,6 +3368,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 149.86 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
 			(at 149.86 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3238,7 +3398,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -3256,7 +3416,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57f7685c-1111-4c92-88de-a935246b3689")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 149.86 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3276,7 +3436,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 149.86 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3309,6 +3469,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22962"
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e1c2e2c9-737a-4097-b59e-08dc9bc7b8a3")
 		)
@@ -3318,7 +3489,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -3336,7 +3507,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "615f2dcb-bd4e-44a7-8415-3a7f694fc3cd")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR03"
 			(at 118.11 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3396,7 +3567,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR056")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -3414,7 +3585,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91230e49-2d7d-486f-8270-921b8bb5ea5b")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR04"
 			(at 118.11 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3474,7 +3645,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR051")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3482,7 +3653,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 133.35 85.09 0)
+		(at 138.43 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3492,8 +3663,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a619f413-d1e2-4541-b31e-53ed1644ffc0")
-		(property "Reference" "#PWR065"
-			(at 133.35 88.9 0)
+		(property "Reference" "#PWR010"
+			(at 138.43 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3504,7 +3675,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 133.35 80.01 0)
+			(at 138.43 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3514,7 +3685,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 85.09 0)
+			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3696,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 85.09 0)
+			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3536,7 +3707,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 133.35 85.09 0)
+			(at 138.43 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3552,7 +3723,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR065")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -3570,7 +3741,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab49709c-1f65-4278-98c0-12c340cda422")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR08"
 			(at 129.54 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3630,7 +3801,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR053")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -3648,7 +3819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9c1b2ae-1a1c-4784-94f8-3e01b202055c")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 90.17 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3799,7 +3970,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -3817,7 +3988,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb33a7a7-cb00-4592-a666-e55ab9f9bfb1")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR01"
 			(at 104.14 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3878,7 +4049,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR02")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -3895,7 +4066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "be584e8e-d2fd-4e5d-b992-b5673f1e1ee1")
-		(property "Reference" "JP3"
+		(property "Reference" "JP2"
 			(at 123.19 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3915,7 +4086,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 123.19 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3957,7 +4128,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "JP3")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -3975,7 +4146,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4385ab7-e72d-4319-8bcb-caa16c50a492")
-		(property "Reference" "U4"
+		(property "Reference" "U1"
 			(at 132.4611 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4033,6 +4204,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "8a66733a-6596-43c0-a622-70109f5c5861")
 		)
@@ -4054,7 +4236,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "U4")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -4092,7 +4274,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 120.65 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4115,6 +4297,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 120.65 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23182"
 			(at 120.65 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4141,8 +4334,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 128.27 87.63 90)
+		(lib_id "Connector:TestPoint")
+		(at 123.19 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4151,29 +4344,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dc9eb3ef-11d2-4f19-b150-4450e2eda186")
-		(property "Reference" "R4"
-			(at 128.27 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 128.27 85.09 90)
+		(uuid "db0d565e-6548-4fca-b093-c9b6b77edf88")
+		(property "Reference" "TP1"
+			(at 125.73 79.2479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 128.27 87.63 0)
+		(property "Value" "12V"
+			(at 125.73 81.7879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +4379,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 87.63 0)
+			(at 128.27 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 123.19 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "662ad225-b97f-4de5-b699-39439027634d")
+		)
+		(instances
+			(project "PicoCarPod_hardware"
+				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 133.35 87.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc9eb3ef-11d2-4f19-b150-4450e2eda186")
+		(property "Reference" "R2"
+			(at 133.35 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 133.35 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 133.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +4467,18 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 128.27 87.63 0)
+			(at 133.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 133.35 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4214,7 +4497,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "R4")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4232,7 +4515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd2280fe-5e47-4b9c-a04e-00e670b46d47")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR05"
 			(at 118.11 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4292,7 +4575,7 @@
 		(instances
 			(project "PicoCarPod_hardware"
 				(path "/6ddcfbb3-7d6c-422a-90fb-94d6da85b716"
-					(reference "#PWR050")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
